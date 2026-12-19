@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lo-fi user flow</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><b id="brandName">Product Flow</b> <span id="brandSub">lo-fi user flow</span></div>
+  <div class="ctl">
+    <button id="prev" class="tb" type="button">Back</button>
+    <span id="pos" class="mono">1 / 1</span>
+    <button id="next" class="tb pri" type="button">Next screen</button>
+    <div class="seg" role="group" aria-label="Frame mode">
+      <button id="fWeb" class="tb sm" type="button" data-frame="web" aria-pressed="true">Web</button>
+      <button id="fMob" class="tb sm" type="button" data-frame="mobile" aria-pressed="false">Mobile</button>
+    </div>
+    <label class="tg"><input type="checkbox" id="tAnn" checked> Annotations</label>
+    <label class="tg"><input type="checkbox" id="tHot"> Show clickable areas</label>
+  </div>
+</header>
+<div class="layout">
+  <nav class="rail" id="rail" aria-label="Flow steps"></nav>
+  <section class="stage">
+    <div class="stagehead"><h1 id="sTitle"></h1><div id="sRef" class="refs"></div></div>
+    <div class="frame frame-web" id="frame">
+      <div class="chrome chrome-web" aria-hidden="true"><i></i><i></i><i></i><span class="url mono" id="sUrl"></span></div>
+      <div class="chrome chrome-mobile" aria-hidden="true"><span class="m-time mono">9:41</span><span class="m-notch"></span><span class="m-route mono" id="mUrl"></span></div>
+      <div class="screen" id="screen"></div>
+      <div class="m-home" aria-hidden="true"><i></i></div>
+    </div>
+    <p class="foot" id="footNote">All names, numbers and dates are placeholder data. Click anywhere highlighted to move through the flow.</p>
+  </section>
+  <aside class="panel" id="panel" aria-label="Screen anatomy and critique"></aside>
+</div>
+<script src="screens.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
